@@ -1,0 +1,30 @@
+.pp-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}
+.pp-rule{display:flex;align-items:center;flex-wrap:wrap;gap:.35rem .6rem}
+.pp-card-note{font-size:1rem;font-weight:500;line-height:1.5}
+.pp-status{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.pp-status>div:first-child{display:flex;flex-direction:column;overflow-wrap:anywhere;min-width:0}
+.pp-target{font-size:clamp(2rem,9vw,4.75rem);line-height:1.08;overflow-wrap:anywhere;margin:.2em 0}
+.pp-forbidden{display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center}
+.pp-forbidden span{display:flex;align-items:center;gap:.4rem;padding:.6rem .8rem;border:1px solid currentColor;border-radius:.65rem;color:#e77070;font-size:clamp(1rem,3vw,1.45rem);font-weight:700;overflow-wrap:anywhere}
+.pp-actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.5rem}
+.pp-actions button{padding-inline:.35rem;min-width:0;min-height:3rem;white-space:normal}
+.pp-results{display:grid;gap:.6rem}
+.pp-results span{display:flex;align-items:center;gap:.7rem}
+.pp-ranking{list-style:none;padding:0;margin:0;display:grid;gap:.8rem}
+.pp-ranking li{display:flex;justify-content:space-between;align-items:center;gap:.7rem;border-bottom:1px solid rgba(128,128,128,.4);padding:.5rem 0}
+@media(max-width:390px){.pp-actions button{flex-direction:column;gap:.25rem;font-size:.77rem}.pp-fields{grid-template-columns:1fr}.pp-status{gap:.4rem}}
+.pp-playing{display:grid;gap:12px;min-width:0}
+.pp-playing .timer{min-width:min(40%,180px);flex-shrink:0}
+.pp-playing .timer-track{min-width:16px}
+.pp-playing .big-card-content{min-width:0;display:grid;justify-items:center;gap:.75rem}
+.pp-playing .big-card{min-height:clamp(114px,24dvh,180px);min-width:0}
+@media(orientation:landscape) and (max-height:530px) and (min-width:600px){
+  .pp-playing{grid-template-columns:1.1fr 1fr;gap:8px}
+  .pp-playing .pp-status,.pp-playing .pp-actions,.pp-playing>.button{grid-column:1/-1}
+  .pp-playing .big-card{min-height:100px;padding:8px;gap:5px}
+  .pp-playing .big-card:only-of-type{grid-column:1/-1}
+  .pp-playing .pp-target{font-size:clamp(1.7rem,4vw,3.4rem)}
+  .pp-playing .panel{padding:9px;gap:8px}
+  .pp-playing .pp-forbidden span{font-size:1rem;padding:.35rem .45rem}
+  .pp-playing .pp-actions button,.pp-playing>.button{min-height:44px;padding:5px 10px}
+}

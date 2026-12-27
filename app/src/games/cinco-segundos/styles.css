@@ -1,0 +1,12 @@
+.cinco {display:grid;gap:1rem;min-width:0}
+.cinco h2 {overflow-wrap:anywhere;margin:.25em 0}
+.cinco p {margin:.5em 0;line-height:1.5}
+.cinco .big-card-content {display:grid;gap:.5rem;justify-items:center;text-align:center;min-width:0}
+.cinco-prompt {font-size:clamp(1.5rem,5vw,2.75rem);line-height:1.15;max-width:25ch}
+.cinco-turn {display:flex;gap:.5rem;justify-content:space-between;flex-wrap:wrap;font-weight:600;}
+.cinco-muted {opacity:.8;font-size:.875rem;display:flex;align-items:center;gap:.5rem}
+.cinco-rank {list-style:none;margin:0;padding:0;display:grid;gap:.7rem}
+.cinco-rank li {display:grid;grid-template-columns:2rem minmax(0,1fr) auto;align-items:baseline;gap:.5rem}
+.cinco-rank strong {overflow-wrap:anywhere}
+.cinco-actions {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem}
+@media(max-width:360px){.cinco-actions{grid-template-columns:1fr}}

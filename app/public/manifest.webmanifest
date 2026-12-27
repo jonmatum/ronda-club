@@ -1,0 +1,5 @@
+{
+  "id":"./","name":"Ronda Club","short_name":"Ronda Club","lang":"es","description":"Juegos familiares con un teléfono","start_url":"./","scope":"./",
+  "display":"standalone","orientation":"any","background_color":"#14152b","theme_color":"#14152b",
+  "icons":[{"src":"icons/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},{"src":"icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"}]
+}
