@@ -9,7 +9,7 @@ type Route='home'|'infiltrado'|'cinco-segundos'|'palabras-prohibidas';
 const games=[
  {id:'infiltrado' as const,title:'El infiltrado',tag:'DEDUCCIÓN',players:'4–12 personas',icon:EyeOff,description:'Una persona no conoce la palabra secreta. Den pistas, escuchen y voten.',tone:'mint'},
  {id:'cinco-segundos' as const,title:'5 segundos',tag:'RAPIDEZ',players:'2–12 equipos',icon:TimerIcon,description:'Decí tres cosas antes de que el tiempo llegue a cero.',tone:'yellow'},
- {id:'palabras-prohibidas' as const,title:'Palabras prohibidas',tag:'PISTAS',players:'2–12 equipos',icon:MessageCircleOff,description:'Explicá la palabra sin usar las cinco pistas prohibidas.',tone:'purple'},
+ {id:'palabras-prohibidas' as const,title:'Palabras prohibidas',tag:'PISTAS',players:'2–12 equipos',icon:MessageCircleOff,description:'Explicá la palabra sin usar las tres palabras prohibidas.',tone:'purple'},
 ];
 const views={infiltrado:Infiltrado,'cinco-segundos':CincoSegundos,'palabras-prohibidas':PalabrasProhibidas};
 const route=():Route=>{const hash=location.hash.slice(1);return games.some(g=>g.id===hash)?hash as Route:'home'};

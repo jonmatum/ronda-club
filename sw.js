@@ -1,5 +1,5 @@
 'use strict';
-const PREFIX='ronda-club:'+self.registration.scope+':',CACHE=PREFIX+"aac323226f167220",FILES=["./assets/index-B25S9QF6.css","./assets/index-BISc2Hhv.js","./icon.svg","./icons/icon-180.png","./icons/icon-192.png","./icons/icon-512.png","./index.html","./manifest.webmanifest","./sounds/correct.wav","./sounds/count.wav","./sounds/end.wav","./sounds/pass.wav","./sounds/start.wav","./sounds/tick.wav"];
+const PREFIX='ronda-club:'+self.registration.scope+':',CACHE=PREFIX+"a7de0eca20f6766e",FILES=["./assets/index-B25S9QF6.css","./assets/index-BN0BbJpL.js","./icon.svg","./icons/icon-180.png","./icons/icon-192.png","./icons/icon-512.png","./index.html","./manifest.webmanifest","./sounds/correct.wav","./sounds/count.wav","./sounds/end.wav","./sounds/pass.wav","./sounds/start.wav","./sounds/tick.wav"];
 const SCOPE=new URL(self.registration.scope),ASSETS=new Set(FILES.map(f=>new URL(f,SCOPE).href));
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES))));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith(PREFIX)&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
